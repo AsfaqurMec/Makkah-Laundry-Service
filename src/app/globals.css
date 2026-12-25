@@ -1,26 +1,182 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Primary Royal & Deep Navy Blue Theme */
+  --color-brand-950: #061530;
+  --color-brand-900: #0a224d;
+  --color-brand-800: #0d3270;
+  --color-brand-700: #12489f;
+  --color-brand-600: #1d5ec4;
+  --color-brand-500: #3b82f6;
+  --color-brand-100: #e2edfc;
+  --color-brand-50: #f1f6fd;
+
+  /* Crisp Gold/Yellow Action Accent */
+  --color-accent-400: #f5d800;
+  --color-accent-500: #e6c800;
+
+  /* Cool Slate-Navy Neutrals */
+  --color-ink-900: #0c1b33;
+  --color-ink-600: #4b5c74;
+  --color-ink-400: #7c8fa8;
+
+  --color-surface: #ffffff;
+  --color-surface-mint: #eef4fc;
+  --color-surface-cool: #f5f8fc;
+  --color-border-soft: #d9e4f2;
+
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #0c1b33;
+  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Marquee strip — pure GPU CSS animation, zero JS overhead */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle section watermark display text */
+.section-watermark {
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  user-select: none;
+  pointer-events: none;
+  color: rgba(18, 72, 159, 0.065);
+}
+
+/* Keep layout flow predictable so AOS scroll trigger offsets fire immediately */
+.below-fold-section {
+  contain: style;
+}
+
+/* Native accessible <details> FAQ accordion with intrinsic height animation */
+.faq-accordion details {
+  border-radius: 14px;
+  border: 1px solid #d9e4f2;
+  background-color: #f5f8fc;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-accordion details[open] {
+  background-color: #ffffff;
+  border-color: #b7cdec;
+  box-shadow: 0 12px 32px -12px rgba(13, 50, 112, 0.14);
+}
+
+.faq-accordion summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-accordion details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-accordion details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-accordion details::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.28s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+.faq-accordion .faq-icon-plus {
+  transition: transform 0.22s ease;
+}
+
+.faq-accordion details[open] .faq-icon-plus {
+  transform: rotate(45deg);
+}
+
+/* Post-interaction accessible form validation (:user-invalid) */
+.alsafwa-field input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #c53030;
+  background-color: #fff5f5;
+}
+
+.alsafwa-field input:is(:user-valid, .user-valid-fallback):not(:placeholder-shown) {
+  border-color: #12489f;
+}
+
+.alsafwa-field .field-error {
+  display: none;
+}
+
+.alsafwa-field input:is(:user-invalid, .user-invalid-fallback) + .field-error {
+  display: block;
+}
+
+/* Native <dialog> modal backdrop polish */
+dialog.booking-dialog::backdrop {
+  background: rgba(6, 21, 48, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+dialog.booking-dialog[open] {
+  animation: dialog-fade-in 0.22s ease-out;
+}
+
+@keyframes dialog-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.booking-dialog[open] {
+    animation: none;
+  }
 }
