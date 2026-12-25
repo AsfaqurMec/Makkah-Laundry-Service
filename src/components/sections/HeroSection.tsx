@@ -136,13 +136,13 @@ export function HeroSection() {
             >
               WhatsApp Pickup
             </ActionButton>
-            <ActionButton
+            {/* <ActionButton
               variant="primary"
               href={SITE_INFO.phoneHref}
               className="w-full bg-brand-900 hover:bg-brand-950 px-6 py-3.5 text-[14.5px] sm:w-auto"
             >
               Call Now
-            </ActionButton>
+            </ActionButton> */}
           </div>
 
           {/* Trustpilot & Google review summary card */}
