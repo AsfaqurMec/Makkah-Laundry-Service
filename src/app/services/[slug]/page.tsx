@@ -280,7 +280,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <div className="faq-accordion mt-9">
                 {service.faqs.map((faq, idx) => (
                   <details key={faq.id} open={idx === 0}>
-                    <summary className="flex min-h-[60px] items-center justify-between gap-4 px-2 py-4 text-left text-[15px] font-medium text-ink-900 sm:px-4">
+                    <summary className="flex min-h-[60px] items-center justify-between gap-4 px-4 py-4.5 text-left text-[15px] font-medium text-ink-900 sm:px-6">
                       <span>{faq.question}</span>
                       <span
                         aria-hidden="true"
@@ -289,7 +289,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                         <Plus className="h-3.5 w-3.5" />
                       </span>
                     </summary>
-                    <div className="px-2 pb-5 pt-0 text-sm leading-relaxed text-ink-600 sm:px-4">
+                    <div className="px-4 pb-5 pt-0 text-sm leading-relaxed text-ink-600 sm:px-6">
                       <p>{faq.answer}</p>
                     </div>
                   </details>

@@ -216,14 +216,14 @@ export function DispatchAndFaqSection() {
             </ActionButton>
           </div>
 
-          <div className="faq-accordion rounded-lg border border-[#d4ccb8] bg-white px-5 sm:px-7">
+          <div className="faq-accordion overflow-hidden rounded-lg border border-[#d4ccb8] bg-white">
             {FAQS.map((item, idx) => (
               <details
                 key={item.id}
                 open={idx === 0}
                 className="group first:border-t-0 last:border-b-0"
               >
-                <summary className="flex min-h-[62px] items-center justify-between gap-4 py-5 text-left text-[15.5px] font-semibold text-[#141713]">
+                <summary className="flex min-h-[64px] items-center justify-between gap-4 px-5 py-5 text-left text-[15.5px] font-semibold text-[#141713] sm:px-7">
                   <span>{item.question}</span>
                   <span
                     aria-hidden="true"
@@ -232,7 +232,7 @@ export function DispatchAndFaqSection() {
                     <Plus className="h-4 w-4" />
                   </span>
                 </summary>
-                <div className="pb-5 pr-8 text-[14.5px] leading-[1.7] text-[#4f544b]">
+                <div className="px-5 pb-6 pt-0 text-[14.5px] leading-[1.7] text-[#4f544b] sm:px-7 sm:pr-14">
                   <p>{item.answer}</p>
                 </div>
               </details>

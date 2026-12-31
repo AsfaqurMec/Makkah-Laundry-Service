@@ -65,7 +65,7 @@ export function FaqSection({
               open={idx === defaultOpenIndex}
               className="group"
             >
-              <summary className="flex min-h-[64px] items-center justify-between gap-6 px-2 py-5 text-left text-[15px] font-medium text-ink-900 sm:px-4 sm:text-[16px]">
+              <summary className="flex min-h-[64px] items-center justify-between gap-6 px-4 py-5 text-left text-[15px] font-medium text-ink-900 sm:px-6 sm:text-[16px]">
                 <span className="flex items-baseline gap-4">
                   <span className="hidden font-display text-[20px] italic text-accent-500 tabular-nums sm:inline">
                     {String(idx + 1).padStart(2, "0")}
@@ -79,7 +79,7 @@ export function FaqSection({
                   <Plus className="h-4 w-4" />
                 </span>
               </summary>
-              <div className="px-2 pb-6 pt-0 text-[14.5px] leading-[1.75] text-ink-600 sm:px-4 sm:pl-14">
+              <div className="px-4 pb-6 pt-0 text-[14.5px] leading-[1.75] text-ink-600 sm:px-6 sm:pl-16">
                 <p>{item.answer}</p>
               </div>
             </details>
