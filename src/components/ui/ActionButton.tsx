@@ -1,7 +1,14 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-type ButtonVariant = "green" | "primary" | "yellow" | "outline-white";
+type ButtonVariant =
+  | "green"
+  | "primary"
+  | "yellow"
+  | "brass"
+  | "white"
+  | "outline"
+  | "outline-white";
 
 interface ActionButtonProps {
   children: React.ReactNode;
@@ -17,13 +24,19 @@ interface ActionButtonProps {
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   green:
-    "bg-brand-700 text-white hover:bg-brand-800 shadow-[0_6px_18px_-6px_rgba(18,72,159,0.45)]",
+    "bg-[#123526] text-white border-2 border-[#123526] hover:bg-[#0a2117] hover:border-[#0a2117] shadow-sm",
   primary:
-    "bg-brand-700 text-white hover:bg-brand-800 shadow-[0_6px_18px_-6px_rgba(18,72,159,0.45)]",
+    "bg-[#123526] text-white border-2 border-[#123526] hover:bg-[#0a2117] hover:border-[#0a2117] shadow-sm",
   yellow:
-    "bg-accent-400 text-ink-900 hover:bg-accent-500 shadow-[0_6px_18px_-6px_rgba(245,216,0,0.45)]",
+    "bg-[#d9ab4e] text-[#091812] border-2 border-[#d9ab4e] hover:bg-[#e7be6b] hover:border-[#e7be6b] shadow-sm",
+  brass:
+    "bg-[#d9ab4e] text-[#091812] border-2 border-[#d9ab4e] hover:bg-[#e7be6b] hover:border-[#e7be6b] shadow-sm",
+  white:
+    "bg-white text-[#102b20] border-2 border-white hover:bg-[#f1ece1] hover:border-[#f1ece1] shadow-sm",
+  outline:
+    "bg-white text-[#123526] border-2 border-[#123526] hover:bg-[#123526] hover:text-white",
   "outline-white":
-    "bg-white/10 text-white border border-white/30 hover:bg-white/20 backdrop-blur-sm",
+    "bg-white/15 text-white border-2 border-white/85 backdrop-blur-sm hover:bg-white hover:text-[#102b20]",
 };
 
 export function ActionButton({
@@ -37,11 +50,11 @@ export function ActionButton({
   showArrow = true,
   external = false,
 }: ActionButtonProps) {
-  const classes = `group inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold tracking-tight transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 active:scale-[0.98] ${VARIANT_CLASSES[variant]} ${className}`;
+  const classes = `group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md px-6 py-3 text-[13.5px] font-bold tracking-[0.01em] leading-none transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9ab4e] active:translate-y-px ${VARIANT_CLASSES[variant]} ${className}`;
 
   const content = (
     <>
-      <span>{children}</span>
+      <span className="inline-flex items-center gap-2">{children}</span>
       {showArrow && (
         <ArrowUpRight
           className="h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

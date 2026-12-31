@@ -113,7 +113,7 @@ export function getOrganizationAndLocalBusinessSchema() {
         name: SITE_INFO.brandName,
         alternateName: [SITE_INFO.alternateName, "Makkah Laundry"],
         description:
-          "Professional laundry, dry cleaning, steam pressing, and 100% fragrance-free Ihram care near Masjid Al-Haram in Makkah with 4-hour express hotel pickup and delivery.",
+          "Professional laundry, dry cleaning, steam pressing, and 100% fragrance-free Ihram care near Masjid Al-Haram in Makkah with 3-hour express hotel pickup and delivery.",
         inLanguage: "en",
         publisher: {
           "@id": BUSINESS_ID,
@@ -125,7 +125,7 @@ export function getOrganizationAndLocalBusinessSchema() {
         name: SITE_INFO.brandName,
         alternateName: SITE_INFO.alternateName,
         description:
-          "Trusted laundry and dry cleaning service at Clock Tower, B1, Makkah near Masjid Al-Haram. Individual machine loads, zero batch mixing, 100% fragrance-free Ihram cleaning, and 4-hour urgent hotel delivery.",
+          "Trusted laundry and dry cleaning service at Jabal Omar - Makkah near Masjid Al-Haram. Individual machine loads, zero batch mixing, 100% fragrance-free Ihram cleaning, and 3-hour urgent hotel delivery.",
         url: SITE_URL,
         logo: {
           "@type": "ImageObject",
@@ -193,7 +193,7 @@ export function getOrganizationAndLocalBusinessSchema() {
           "Dry Cleaning for Thobes and Abayas",
           "Steam Ironing and Pressing",
           "Stain Removal",
-          "4-Hour Urgent Hotel Laundry Delivery in Makkah",
+          "3-Hour Urgent Hotel Laundry Delivery in Makkah",
         ],
         ...(SITE_INFO.socialProfiles.length > 0
           ? { sameAs: SITE_INFO.socialProfiles }

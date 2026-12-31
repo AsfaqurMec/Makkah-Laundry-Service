@@ -1,60 +1,62 @@
 import Image from "next/image";
-import { Sparkles } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { getPickupWhatsAppUrl } from "@/lib/whatsapp";
+import { SITE_INFO } from "@/data/siteData";
 import { ActionButton } from "@/components/ui/ActionButton";
 
 export function PreFooterCta() {
-
   return (
     <section
       aria-label="Schedule your laundry pickup today"
-      className="relative bg-white pt-6 sm:pt-10"
+      className="relative overflow-hidden bg-[#091812] text-white"
     >
-      {/* Split dark blue bottom background to create the sleek overlapping card look */}
+      <Image
+        src="/images/cta-van-bg.webp"
+        alt="Makkah Laundry Service delivery van parked outside an illuminated Makkah hotel entrance at dusk"
+        fill
+        loading="lazy"
+        sizes="100vw"
+        className="object-cover opacity-50"
+      />
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 h-1/2 bg-brand-950"
+        className="absolute inset-0 bg-gradient-to-r from-[#091812]/94 via-[#091812]/74 to-[#091812]/38"
       />
-      <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div
-          data-aos="fade-up"
-          className="relative overflow-hidden rounded-3xl border-[6px] border-white bg-brand-950 px-6 py-10 shadow-[0_24px_60px_-24px_rgba(6,21,48,0.55)] sm:border-[8px] sm:px-12 sm:py-14 lg:py-16"
-        >
-          <Image
-            src="/images/cta-van-bg.webp"
-            alt="Makkah Laundry Service delivery van prepared for fast hotel pickup across Makkah"
-            fill
-            loading="lazy"
-            sizes="(max-width: 1280px) 100vw, 1152px"
-            className="object-cover opacity-50"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-brand-950/92 via-brand-900/75 to-brand-900/35"
-          />
 
-          <div className="relative z-10 max-w-lg">
-            <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-accent-400">
-              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Get Your Services</span>
-            </div>
-            <h2 className="mt-2.5 text-2xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-4xl">
-              Book Reliable Laundry Today
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-white/80">
-              Fast, hygienic, fragrance-free Ihram care and hotel pickup across
-              Makkah — ready when you need it.
-            </p>
-            <div className="mt-6 sm:mt-7">
-              <ActionButton
-                variant="yellow"
-                href={getPickupWhatsAppUrl()}
-                external
-                className="w-full sm:w-auto"
-              >
-                Schedule A Pickup
-              </ActionButton>
-            </div>
+      <div className="relative z-10 mx-auto max-w-7xl px-4 py-18 sm:px-6 sm:py-24 lg:px-8">
+        <div className="max-w-xl">
+          <p className="inline-flex items-center gap-2.5 text-[12px] font-bold uppercase tracking-[0.18em] text-[#d9ab4e]">
+            <span aria-hidden="true" className="h-[2px] w-6 bg-[#d9ab4e]" />
+            Doorstep Dispatch
+          </p>
+
+          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] text-white sm:text-[52px]">
+            Fresh garments, waiting when you return from{" "}
+            <em className="font-normal italic text-[#f2cc7b]">Al-Haram.</em>
+          </h2>
+
+          <p className="mt-4 text-[15.5px] leading-[1.7] text-white/85">
+            Book a courier to your hotel lobby or room across Jabal Omar, Clock
+            Tower, and Ajyad — 3-hour Urgent Express or free 10-hour delivery.
+          </p>
+
+          <div className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+            <ActionButton
+              variant="brass"
+              href={getPickupWhatsAppUrl()}
+              external
+              className="w-full px-7 py-3.5 text-[14px] sm:w-auto"
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              Schedule a Pickup
+            </ActionButton>
+            <ActionButton
+              variant="white"
+              href={SITE_INFO.phoneHref}
+              className="w-full px-7 py-3.5 text-[14px] sm:w-auto"
+            >
+              Call {SITE_INFO.phoneDisplay}
+            </ActionButton>
           </div>
         </div>
       </div>

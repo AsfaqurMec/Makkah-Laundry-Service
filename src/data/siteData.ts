@@ -28,19 +28,19 @@ export const SITE_INFO = {
     "Assalamu Alaikum! I would like to schedule a laundry pickup in Makkah.",
   email: "info@makkahlaundryservice.com",
   emailHref: "mailto:info@makkahlaundryservice.com",
-  address: "Clock Tower, B1, Makkah, Saudi Arabia",
-  shortAddress: "Clock Tower, B1, Makkah, Saudi Arabia",
-  streetAddress: "Abraj Al Bait Clock Tower, Basement Level B1",
+  address: "Jabal Omar - Makkah",
+  shortAddress: "Jabal Omar - Makkah",
+  streetAddress: "Jabal Omar",
   city: "Makkah",
   region: "Makkah Province",
   postalCode: "24231",
   countryCode: "SA",
-  latitude: 21.4188,
-  longitude: 39.8256,
+  latitude: 21.4216,
+  longitude: 39.8211,
   mapEmbedUrl:
-    "https://www.openstreetmap.org/export/embed.html?bbox=39.8180%2C21.4130%2C39.8330%2C21.4250&layer=mapnik&marker=21.4188%2C39.8256",
+    "https://www.openstreetmap.org/export/embed.html?bbox=39.8140%2C21.4160%2C39.8290%2C21.4280&layer=mapnik&marker=21.4216%2C39.8211",
   mapExternalUrl:
-    "https://www.google.com/maps/search/?api=1&query=Abraj+Al+Bait+Clock+Tower+Makkah+Saudi+Arabia",
+    "https://www.google.com/maps/search/?api=1&query=Jabal+Omar+Makkah+Saudi+Arabia",
   serviceAreas: [
     "Masjid Al-Haram",
     "Abraj Al Bait (Clock Tower)",
@@ -157,11 +157,11 @@ export const SERVICES: ServiceItem[] = [
     planSuggestion: "Urgent Plan (Urgent Wash/Dry/Iron)",
     priceFrom: 18,
     priceUnit: "kg",
-    turnaround: "4 Hours (Urgent) or 12 Hours (Standard)",
+    turnaround: "3 Hours (Urgent) or 10 Hours (Standard)",
     seoTitle:
       "Ihram Cleaning Makkah | 100% Fragrance-Free Wash Near Masjid Al-Haram",
     seoDescription:
-      "Dedicated fragrance-free Ihram laundry in Makkah. Washed separately in sanitized machines with unscented detergents to preserve Taharah for Hajj & Umrah. 4-hour hotel delivery.",
+      "Dedicated fragrance-free Ihram laundry in Makkah. Washed separately in sanitized machines with unscented detergents to preserve Taharah for Hajj & Umrah. 3-hour hotel delivery.",
     keywords: [
       "Ihram cleaning Makkah",
       "Ihram laundry near Haram",
@@ -204,7 +204,7 @@ export const SERVICES: ServiceItem[] = [
     serviceHighlights: [
       "100% perfume-free & fragrance-free detergents",
       "Isolated machine per customer — never combined",
-      "4-hour Urgent hotel return or 12-hour Standard delivery",
+      "3-hour Urgent hotel return or 10-hour Standard delivery",
       "Soft fiber care that preserves cotton comfort",
     ],
     faqs: [
@@ -224,7 +224,7 @@ export const SERVICES: ServiceItem[] = [
         id: "ihram-speed",
         question: "How fast can you return my Ihram to my hotel?",
         answer:
-          "With our Urgent Plan, we deliver fresh, sealed Ihram garments back to your Makkah hotel within 4 hours. Standard delivery takes 12 hours.",
+          "With our Urgent Plan, we deliver fresh, sealed Ihram garments back to your Makkah hotel within 3 hours. Standard delivery takes 10 hours.",
       },
     ],
   },
@@ -238,10 +238,10 @@ export const SERVICES: ServiceItem[] = [
     image: "/images/service-dry-cleaning.webp",
     alt: "Pressed white thobes, navy suits, and delicate garments hanging in a modern dry cleaner",
     ogImage: "/images/og/og-dry-cleaning.jpg",
-    planSuggestion: "Standard Plan (12 Hours Wash & Delivery)",
+    planSuggestion: "Standard Plan (10 Hours Wash & Delivery)",
     priceFrom: 18,
     priceUnit: "kg",
-    turnaround: "12 Hours (Standard) or Express",
+    turnaround: "10 Hours (Standard) or Express",
     seoTitle:
       "Dry Cleaning Makkah | Thobe, Abaya & Suit Care Near Clock Tower",
     seoDescription:
@@ -288,7 +288,7 @@ export const SERVICES: ServiceItem[] = [
       "Protects delicate embroidery, wool, and silk fibers",
       "Zero shrinkage and color-safe finishing",
       "Individual order tracking from pickup to hanger delivery",
-      "Free pickup & delivery on Standard 12-hour orders",
+      "Free pickup & delivery on Standard 10-hour orders",
     ],
     faqs: [
       {
@@ -301,7 +301,7 @@ export const SERVICES: ServiceItem[] = [
         id: "dc-turnaround",
         question: "How long does dry cleaning take in Makkah?",
         answer:
-          "Most dry cleaning orders are collected, cleaned, steamed, and delivered back to your hotel within 12 hours.",
+          "Most dry cleaning orders are collected, cleaned, steamed, and delivered back to your hotel within 10 hours.",
       },
     ],
   },
@@ -318,7 +318,7 @@ export const SERVICES: ServiceItem[] = [
     planSuggestion: "Standard Plan (Press/Ironing/Folding)",
     priceFrom: 15,
     priceUnit: "kg",
-    turnaround: "Within 12 Hours (4-Hour Urgent Available)",
+    turnaround: "Within 10 Hours (3-Hour Urgent Available)",
     seoTitle:
       "Ironing & Steam Pressing Service in Makkah | From SAR 15/kg",
     seoDescription:
@@ -356,14 +356,14 @@ export const SERVICES: ServiceItem[] = [
           "Each fabric type is pressed at its optimal steam setting to eliminate wrinkles without shine marks.",
       },
       {
-        title: "Folded or Hanger Delivery Within 12 Hours",
+        title: "Folded or Hanger Delivery Within 10 Hours",
         description:
           "Returned neatly folded or on hangers in protective wrap straight to your room or concierge.",
       },
     ],
     serviceHighlights: [
       "Transparent SAR 15/kg pressing rate",
-      "Free pickup & delivery included within 12 hours",
+      "Free pickup & delivery included within 10 hours",
       "Choice of crisp folding or hanger delivery",
       "Safe steam temperatures for cotton, linen & synthetics",
     ],
@@ -372,7 +372,7 @@ export const SERVICES: ServiceItem[] = [
         id: "press-rate",
         question: "How much does ironing and pressing cost per kg?",
         answer:
-          "Our Press/Ironing/Folding Standard Plan is SAR 15 per kg, including free pickup and delivery anywhere around central Makkah within 12 hours.",
+          "Our Press/Ironing/Folding Standard Plan is SAR 15 per kg, including free pickup and delivery anywhere around central Makkah within 10 hours.",
       },
       {
         id: "press-hanger",
@@ -392,10 +392,10 @@ export const SERVICES: ServiceItem[] = [
     image: "/images/service-wash-fold.webp",
     alt: "Stacks of freshly washed white, sage green, and blue cotton towels neatly folded",
     ogImage: "/images/og/og-wash-and-fold.jpg",
-    planSuggestion: "Standard Plan (12 Hours Wash & Delivery)",
+    planSuggestion: "Standard Plan (10 Hours Wash & Delivery)",
     priceFrom: 18,
     priceUnit: "kg",
-    turnaround: "12 Hours (4-Hour Urgent Available)",
+    turnaround: "10 Hours (3-Hour Urgent Available)",
     seoTitle:
       "Wash & Fold Laundry Service in Makkah | SAR 18/kg Free Pickup",
     seoDescription:
@@ -442,7 +442,7 @@ export const SERVICES: ServiceItem[] = [
       "SAR 18/kg all-inclusive with free pickup & delivery",
       "Whites and colored clothes always washed separately",
       "Individual customer machines — zero batch mixing",
-      "Delivered in hygienically sealed packaging in 12 hours",
+      "Delivered in hygienically sealed packaging in 10 hours",
     ],
     faqs: [
       {
@@ -469,10 +469,10 @@ export const SERVICES: ServiceItem[] = [
     image: "/images/service-stain-removal.webp",
     alt: "Specialist carefully inspecting and treating fabric for stain removal",
     ogImage: "/images/og/og-stain-removal.jpg",
-    planSuggestion: "Standard Plan (12 Hours Wash & Delivery)",
+    planSuggestion: "Standard Plan (10 Hours Wash & Delivery)",
     priceFrom: 18,
     priceUnit: "kg",
-    turnaround: "12 Hours (Standard) or 4-Hour Urgent",
+    turnaround: "10 Hours (Standard) or 3-Hour Urgent",
     seoTitle:
       "Expert Stain Removal Laundry in Makkah | White Thobe & Ihram Care",
     seoDescription:
@@ -548,30 +548,30 @@ export const SERVICES: ServiceItem[] = [
     planSuggestion: "Urgent Plan (Urgent Wash/Dry/Iron)",
     priceFrom: 15,
     priceUnit: "kg",
-    turnaround: "4 Hours (Urgent) or 12 Hours (Free Delivery)",
+    turnaround: "3 Hours (Urgent) or 10 Hours (Free Delivery)",
     seoTitle:
-      "Hotel Laundry Pickup & Delivery in Makkah | 4-Hour Express Near Haram",
+      "Hotel Laundry Pickup & Delivery in Makkah | 3-Hour Express Near Haram",
     seoDescription:
-      "Fast doorstep laundry pickup & delivery across Makkah hotels—Clock Tower, Jabal Omar, Ajyad & Masjid Al-Haram. Free 12-hour delivery or 4-hour Urgent Express.",
+      "Fast doorstep laundry pickup & delivery across Makkah hotels—Clock Tower, Jabal Omar, Ajyad & Masjid Al-Haram. Free 10-hour delivery or 3-hour Urgent Express.",
     keywords: [
       "laundry pickup delivery Makkah",
       "hotel laundry delivery near Masjid Al Haram",
-      "4 hour express laundry Makkah",
+      "3 hour express laundry Makkah",
       "Clock Tower laundry pickup",
       "Jabal Omar laundry delivery",
       "24/7 laundry pickup Makkah",
     ],
-    heroEyebrow: "4-Hour Express & Free 12-Hour Hotel Courier",
+    heroEyebrow: "3-Hour Express & Free 10-Hour Hotel Courier",
     overview:
       "Skip walking through crowded streets carrying laundry bags. Our uniformed Makkah courier team picks up directly from your hotel reception, concierge, or residence around Clock Tower, Jabal Omar, Ajyad, Ibrahim Al Khalil, and Aziziyah—weighing digitally at collection and delivering neatly sealed garments straight back to you.",
     idealFor: [
-      "Hotel guests near Masjid Al-Haram needing fast 4-hour Urgent turnaround",
+      "Hotel guests near Masjid Al-Haram needing fast 3-hour Urgent turnaround",
       "Pilgrims wanting zero hassle—schedule online or via WhatsApp in 30 seconds",
       "Large family or group bookings needing reliable scheduled collection",
     ],
     garmentsHandled: [
       "All Standard Wash & Fold Bags",
-      "Urgent 4-Hour Ihram & Daily Wear",
+      "Urgent 3-Hour Ihram & Daily Wear",
       "Dry Cleaning & Pressing Hanger Orders",
       "Family & Group Pilgrim Laundry",
     ],
@@ -587,14 +587,14 @@ export const SERVICES: ServiceItem[] = [
           "Our courier weighs your bag on arrival and sends your exact SAR quote on WhatsApp before washing begins.",
       },
       {
-        title: "4-Hour Urgent or 12-Hour Free Return",
+        title: "3-Hour Urgent or 10-Hour Free Return",
         description:
           "Track live order updates and receive freshly sealed laundry back at your doorstep on time.",
       },
     ],
     serviceHighlights: [
-      "Free pickup & delivery on all 12-hour Standard Plans",
-      "4-Hour Urgent Express delivery (SAR 5 pickup/delivery fee)",
+      "Free pickup & delivery on all 10-hour Standard Plans",
+      "3-Hour Urgent Express delivery (SAR 5 pickup/delivery fee)",
       "Serving Clock Tower, Jabal Omar, Ajyad & central Makkah",
       "Live WhatsApp order updates and transparent digital weighing",
     ],
@@ -609,7 +609,7 @@ export const SERVICES: ServiceItem[] = [
         id: "pd-urgent",
         question: "How fast is the Urgent Plan delivery?",
         answer:
-          "Our Urgent Plan completes washing, drying, pressing, and hotel return within 4 hours anywhere in Makkah for SAR 25/kg (+ SAR 5 pickup & delivery).",
+          "Our Urgent Plan completes washing, drying, pressing, and hotel return within 3 hours anywhere in Makkah for SAR 25/kg (+ SAR 5 pickup & delivery).",
       },
     ],
   },
@@ -629,7 +629,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     features: [
       "Press / Ironing / Folding",
       "Price: 15 Riyal / KG",
-      "Delivery Time: Within 12 Hours",
+      "Delivery Time: Within 10 Hours",
       "Delivery On Client's Demand",
       "Pickup & Delivery: Free (Included)",
     ],
@@ -646,14 +646,14 @@ export const PRICING_PLANS: PricingPlan[] = [
       "Press / Ironing",
       "Folding or Hanger",
       "Pick-up & Delivery: 5 Riyal",
-      "Delivery Time: Within 4 Hours",
+      "Delivery Time: Within 3 Hours",
       "Service Area: Around Makkah Only",
     ],
   },
   {
     id: "standard-wash",
     name: "Standard Plan",
-    subtitle: "12 Hours Wash & Delivery",
+    subtitle: "10 Hours Wash & Delivery",
     price: 18,
     unit: "kg",
     features: [
@@ -661,7 +661,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       "Press / Ironing",
       "Folding or Hanger",
       "Free Pick up & Delivery Included",
-      "Delivery Time: 12 Hours",
+      "Delivery Time: 10 Hours",
     ],
   },
 ];
@@ -722,7 +722,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: "fatima-zahra",
     quote:
-      "Fastest pickup right from our hotel near Al-Haram. Our family's thobes and abayas came back spotless, pressed, and individually sealed within 4 hours on the Urgent Plan. Truly dependable!",
+      "Fastest pickup right from our hotel near Al-Haram. Our family's thobes and abayas came back spotless, pressed, and individually sealed within 3 hours on the Urgent Plan. Truly dependable!",
     author: "Fatima Al-Mansoor",
     role: "Umrah Pilgrim",
     rating: 5,
@@ -768,7 +768,7 @@ export const FAQS: FaqItem[] = [
     id: "turnaround-time",
     question: "How long does the laundry process take?",
     answer:
-      "Our Standard Plan delivers within 12 hours, and our Urgent Plan completes wash, dry, press, and hotel delivery within just 4 hours anywhere in Makkah.",
+      "Our Standard Plan delivers within 10 hours, and our Urgent Plan completes wash, dry, press, and hotel delivery within just 3 hours anywhere in Makkah.",
   },
   {
     id: "laundry-weight",
@@ -795,7 +795,7 @@ export const FULL_FAQS: FaqItem[] = [
     id: "process-duration",
     question: "How long does the laundry process take?",
     answer:
-      "Standard Wash & Delivery and Press/Ironing orders are returned within 12 hours. For urgent stays, our Urgent Plan delivers fresh, pressed garments back to your hotel within 4 hours.",
+      "Standard Wash & Delivery and Press/Ironing orders are returned within 10 hours. For urgent stays, our Urgent Plan delivers fresh, pressed garments back to your hotel within 3 hours.",
   },
   {
     id: "perfume-ihram",

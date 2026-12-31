@@ -6,11 +6,11 @@ export default function manifest(): MetadataRoute.Manifest {
     name: SITE_INFO.brandName,
     short_name: "Makkah Laundry",
     description:
-      "Fast pickup & delivery laundry near Masjid Al-Haram, Makkah. 100% fragrance-free Ihram care, dry cleaning, steam pressing, and 4-hour urgent wash.",
+      "Fast pickup & delivery laundry near Masjid Al-Haram, Makkah. 100% fragrance-free Ihram care, dry cleaning, steam pressing, and 3-hour urgent wash.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#12489f",
+    background_color: "#fbf9f4",
+    theme_color: "#163629",
     lang: "en",
     categories: ["lifestyle", "travel", "utilities"],
     icons: [

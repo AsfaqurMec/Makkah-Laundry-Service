@@ -12,9 +12,15 @@ export function FloatingWhatsApp() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Makkah Laundry Service on WhatsApp"
-      className="fixed bottom-4 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_10px_28px_-6px_rgba(37,211,102,0.7)] transition-transform duration-200 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700 sm:bottom-6 sm:right-6 sm:h-13 sm:w-13"
+      className="group fixed bottom-5 right-5 z-40 inline-flex h-12 items-center gap-2 rounded-full border-2 border-[#d9ab4e] bg-[#0f2b20] px-4 text-white shadow-[0_12px_30px_-8px_rgba(9,24,18,0.6)] transition hover:bg-[#1a4332] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9ab4e] sm:bottom-6 sm:right-6 sm:px-5"
     >
-      <MessageCircle className="h-6 w-6 fill-white/20" aria-hidden="true" />
+      <MessageCircle
+        className="h-4.5 w-4.5 shrink-0 text-[#d9ab4e]"
+        aria-hidden="true"
+      />
+      <span className="hidden text-[13px] font-bold tracking-[0.01em] sm:inline">
+        WhatsApp Us
+      </span>
     </a>
   );
 }

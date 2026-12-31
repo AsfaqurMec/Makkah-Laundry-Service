@@ -26,10 +26,15 @@ export function getPlanWhatsAppUrl(
   planName: string,
   subtitle: string,
   price: number,
-  unit: string
+  unit: string,
+  estimatedKg?: number,
+  pickupFee = 0
 ): string {
+  const estimateLine = estimatedKg
+    ? `\nEstimated Weight: ${estimatedKg} ${unit} (~SAR ${estimatedKg * price + pickupFee}${pickupFee ? ` incl. SAR ${pickupFee} delivery` : ""})`
+    : "";
   return buildWhatsAppUrl(
-    `Assalamu Alaikum! I would like to choose the *${planName}* (${subtitle} - SAR ${price}/${unit}) from ${SITE_INFO.brandName}.\nPlease confirm pickup details.`
+    `Assalamu Alaikum! I would like to choose the *${planName}* (${subtitle} - SAR ${price}/${unit}) from ${SITE_INFO.brandName}.${estimateLine}\nPlease confirm pickup details.`
   );
 }
 

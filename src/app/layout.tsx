@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "aos/dist/aos.css";
 import "./globals.css";
 import { AosProvider } from "@/components/providers/AosProvider";
@@ -12,10 +12,18 @@ import {
   getOrganizationAndLocalBusinessSchema,
 } from "@/lib/seo";
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-plus-jakarta",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-dm-sans",
+  display: "swap",
+});
+
+const cormorantGaramond = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
   display: "swap",
 });
 
@@ -23,8 +31,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#12489f" },
-    { media: "(prefers-color-scheme: dark)", color: "#061530" },
+    { media: "(prefers-color-scheme: light)", color: "#163629" },
+    { media: "(prefers-color-scheme: dark)", color: "#091812" },
   ],
   colorScheme: "light",
 };
@@ -52,7 +60,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_INFO.brandName}`,
   },
   description:
-    "Professional garment care with quick pickup and delivery around Masjid Al-Haram, Makkah. Dedicated fragrance-free Ihram cleaning, dry cleaning, pressing, and 4-hour urgent wash.",
+    "Professional garment care with quick pickup and delivery around Masjid Al-Haram, Makkah. Dedicated fragrance-free Ihram cleaning, dry cleaning, pressing, and 3-hour urgent wash.",
   applicationName: SITE_INFO.brandName,
   authors: [{ name: SITE_INFO.brandName, url: SITE_URL }],
   creator: SITE_INFO.brandName,
@@ -67,8 +75,9 @@ export const metadata: Metadata = {
     "dry cleaning near Haram",
     "urgent laundry Makkah",
     "hotel laundry pickup Makkah",
+    "Jabal Omar laundry Makkah",
     "Clock Tower laundry Makkah",
-    "4 hour laundry Makkah",
+    "3 hour laundry Makkah",
   ],
   alternates: {
     canonical: SITE_URL,
@@ -86,6 +95,7 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
       { url: "/icon-48x48.png", sizes: "48x48", type: "image/png" },
       { url: "/icon-96x96.png", sizes: "96x96", type: "image/png" },
       { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
@@ -124,7 +134,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${SITE_INFO.brandName} | Fast Pickup, Dry Cleaning & Ihram Care`,
     description:
-      "Fast hotel pickup & delivery near Masjid Al-Haram. 100% fragrance-free Ihram care, dry cleaning, and 4-hour urgent wash from SAR 15/kg.",
+      "Fast hotel pickup & delivery near Masjid Al-Haram. 100% fragrance-free Ihram care, dry cleaning, and 3-hour urgent wash from SAR 15/kg.",
     images: [
       {
         url: DEFAULT_OG_IMAGE,
@@ -138,8 +148,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} antialiased`}>
-      <body className="min-h-screen bg-white text-ink-900 font-sans overflow-x-clip">
+    <html
+      lang="en"
+      className={`${dmSans.variable} ${cormorantGaramond.variable} antialiased`}
+    >
+      <body
+        suppressHydrationWarning
+        className="min-h-screen bg-surface text-ink-900 font-sans overflow-x-clip"
+      >
         <JsonLd data={getOrganizationAndLocalBusinessSchema()} />
         <AosProvider>
           <BookingProvider>{children}</BookingProvider>

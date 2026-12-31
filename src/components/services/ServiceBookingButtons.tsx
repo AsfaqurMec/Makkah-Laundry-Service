@@ -15,31 +15,25 @@ export function ServiceBookingButtons({
   const whatsappHref = getServiceWhatsAppUrl(serviceTitle, planSuggestion);
 
   return (
-    <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+    <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
       <ActionButton
         variant="primary"
         href={whatsappHref}
         external
-        className="w-full sm:w-auto"
+        className="w-full px-5 sm:w-auto"
       >
-        Book {serviceTitle}
+        <span className="inline-flex items-center gap-2 whitespace-nowrap">
+          <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+          Book This Service
+        </span>
       </ActionButton>
       <ActionButton
-        variant="yellow"
+        variant="outline"
         href={SITE_INFO.phoneHref}
-        className="w-full sm:w-auto"
+        className="w-full whitespace-nowrap px-5 sm:w-auto"
       >
         Call {SITE_INFO.phoneDisplay}
       </ActionButton>
-      <a
-        href={whatsappHref}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:brightness-95 sm:w-auto"
-      >
-        <MessageCircle className="h-4 w-4" aria-hidden="true" />
-        <span>WhatsApp Pickup</span>
-      </a>
     </div>
   );
 }

@@ -1,5 +1,3 @@
-import { Sparkles } from "lucide-react";
-
 interface SectionHeadingProps {
   eyebrow: string;
   title: string;
@@ -14,7 +12,6 @@ interface SectionHeadingProps {
 export function SectionHeading({
   eyebrow,
   title,
-  watermark,
   subtitle,
   align = "center",
   theme = "light",
@@ -28,38 +25,37 @@ export function SectionHeading({
     <div
       className={`relative ${isCenter ? "mx-auto max-w-2xl text-center" : "text-left"} ${className}`}
     >
-      {watermark && (
+      <div
+        className={`inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] ${
+          isDark ? "text-accent-300" : "text-brand-700"
+        } ${isCenter ? "justify-center" : "justify-start"}`}
+      >
         <span
           aria-hidden="true"
-          className={`section-watermark pointer-events-none absolute -top-3 ${
-            isCenter ? "left-1/2 -translate-x-1/2" : "left-0"
-          } whitespace-nowrap ${
-            isDark ? "!text-white/[0.06]" : ""
-          }`}
-        >
-          {watermark}
-        </span>
-      )}
-      <div
-        className={`relative z-10 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] ${
-          isDark ? "text-accent-400" : "text-brand-700"
-        }`}
-      >
-        <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+          className={`h-px w-7 ${isDark ? "bg-accent-400/70" : "bg-accent-500"}`}
+        />
         <span>{eyebrow}</span>
+        {isCenter && (
+          <span
+            aria-hidden="true"
+            className={`h-px w-7 ${isDark ? "bg-accent-400/70" : "bg-accent-500"}`}
+          />
+        )}
       </div>
+
       <h2
         id={id}
-        className={`relative z-10 mt-2 text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl ${
-          isDark ? "text-white" : "text-ink-900"
+        className={`mt-3.5 font-display text-[36px] font-semibold leading-[1.06] tracking-[-0.015em] sm:text-[46px] lg:text-[52px] ${
+          isDark ? "text-surface" : "text-ink-900"
         }`}
       >
         {title}
       </h2>
+
       {subtitle && (
         <p
-          className={`relative z-10 mt-3 text-[15px] leading-relaxed ${
-            isDark ? "text-white/80" : "text-ink-600"
+          className={`mt-4 text-[15px] leading-[1.7] ${
+            isDark ? "text-surface/75" : "text-ink-600"
           }`}
         >
           {subtitle}

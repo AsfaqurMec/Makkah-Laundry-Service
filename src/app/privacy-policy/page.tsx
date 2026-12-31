@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { TopBar } from "@/components/layout/TopBar";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -38,17 +37,16 @@ export default function PrivacyPolicyPage() {
           ]),
         ]}
       />
-      <TopBar />
       <Navbar />
       <main>
         <PageBanner title="Privacy Policy" breadcrumb="Privacy Policy" />
 
-        <section className="bg-white py-12 sm:py-16 lg:py-20">
-          <div className="mx-auto max-w-3xl space-y-6 px-4 text-sm leading-relaxed text-ink-600 sm:px-6 sm:text-[15px] lg:px-8">
-            <p className="text-xs font-semibold uppercase tracking-wider text-brand-700">
+        <section className="bg-surface py-14 sm:py-20">
+          <div className="mx-auto max-w-3xl space-y-6 px-4 text-[15px] leading-[1.75] text-ink-600 sm:px-6 lg:px-8">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-700">
               Last Updated: December 2026
             </p>
-            <h2 className="text-2xl font-extrabold text-ink-900">
+            <h2 className="font-display text-[30px] font-semibold text-ink-900">
               1. Information We Collect
             </h2>
             <p>
@@ -59,7 +57,7 @@ export default function PrivacyPolicyPage() {
               instructions (such as fragrance-free Ihram care).
             </p>
 
-            <h2 className="text-2xl font-extrabold text-ink-900">
+            <h2 className="font-display text-[30px] font-semibold text-ink-900">
               2. How We Use Your Information
             </h2>
             <p>
@@ -69,7 +67,7 @@ export default function PrivacyPolicyPage() {
               We never sell or rent customer information to third parties.
             </p>
 
-            <h2 className="text-2xl font-extrabold text-ink-900">
+            <h2 className="font-display text-[30px] font-semibold text-ink-900">
               3. Data Retention &amp; Contact
             </h2>
             <p>
@@ -77,21 +75,21 @@ export default function PrivacyPolicyPage() {
               questions, please email{" "}
               <a
                 href={SITE_INFO.emailHref}
-                className="font-bold text-brand-700 underline underline-offset-2"
+                className="font-medium text-brand-800 underline underline-offset-4"
               >
                 {SITE_INFO.email}
               </a>{" "}
               or call{" "}
               <a
                 href={SITE_INFO.phoneHref}
-                className="font-bold text-brand-700 underline underline-offset-2"
+                className="font-medium text-brand-800 underline underline-offset-4"
               >
                 {SITE_INFO.phoneDisplay}
               </a>
               . You may also review our{" "}
               <Link
                 href="/terms-of-service"
-                className="font-bold text-brand-700 underline underline-offset-2"
+                className="font-medium text-brand-800 underline underline-offset-4"
               >
                 Terms of Service
               </Link>

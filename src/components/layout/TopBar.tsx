@@ -1,37 +1,31 @@
-import Link from "next/link";
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { SITE_INFO } from "@/data/siteData";
 
 export function TopBar() {
   return (
-    <div className="hidden bg-brand-900 text-white/90 sm:block">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2 text-[12px] lg:px-8">
-        <p className="truncate">
-          {SITE_INFO.tagline}{" "}
-          <Link
-            href="/contact"
-            className="font-bold text-accent-400 underline-offset-2 hover:underline"
-          >
-            Contact Us !
-          </Link>
+    <div className="hidden bg-brand-950 text-surface/80 sm:block">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2 text-[11px] tracking-[0.06em] lg:px-8">
+        <p className="flex items-center gap-2 truncate uppercase">
+          <MapPin className="h-3 w-3 shrink-0 text-accent-400" aria-hidden="true" />
+          <span>{SITE_INFO.address} · Serving Masjid Al-Haram &amp; Hotels 24/7</span>
         </p>
 
-        <div className="flex items-center gap-5 shrink-0 lg:gap-6">
+        <div className="flex shrink-0 items-center gap-5 lg:gap-6">
           <a
             href={SITE_INFO.emailHref}
-            className="inline-flex items-center gap-1.5 transition hover:text-accent-400"
+            className="inline-flex items-center gap-1.5 transition hover:text-accent-300"
           >
-            <Mail className="h-3.5 w-3.5 text-accent-400" aria-hidden="true" />
+            <Mail className="h-3 w-3 text-accent-400" aria-hidden="true" />
             <span>{SITE_INFO.email}</span>
           </a>
-          <span
-            aria-hidden="true"
-            className="hidden h-3 w-px bg-white/20 md:block"
-          />
-          <span className="hidden items-center gap-1.5 md:inline-flex">
-            <MapPin className="h-3.5 w-3.5 text-accent-400" aria-hidden="true" />
-            <span>{SITE_INFO.address}</span>
-          </span>
+          <span aria-hidden="true" className="hidden h-3 w-px bg-surface/20 md:block" />
+          <a
+            href={SITE_INFO.phoneHref}
+            className="hidden items-center gap-1.5 font-medium text-surface transition hover:text-accent-300 md:inline-flex"
+          >
+            <Phone className="h-3 w-3 text-accent-400" aria-hidden="true" />
+            <span className="tabular-nums">{SITE_INFO.phoneDisplay}</span>
+          </a>
         </div>
       </div>
     </div>

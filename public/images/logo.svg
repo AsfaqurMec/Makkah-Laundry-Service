@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none">
-  <path d="M9 48L21 18C22.4 14.5 27.2 14.5 28.6 18L36 36.5L28 48H9Z" fill="#0d3270"/>
-  <path d="M27.5 48L37 22C38.4 18.2 43.6 18.2 45 22L55 48H43.5L40.5 39L37 48H27.5Z" fill="#2563eb"/>
-  <path d="M25.5 16L32 31.5L38.5 20" stroke="#f5d800" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="51" cy="14" r="4" fill="#60a5fa"/>
-  <text x="69" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="#0a224d">MAKKAH</text>
-  <text x="70" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.1" fill="#1d5ec4">LAUNDRY SERVICE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" fill="none">
+  <rect x="1" y="1" width="46" height="46" rx="2" fill="#163629" stroke="#c79f52" stroke-width="1.2" stroke-opacity="0.7"/>
+  <path d="M12 37V22.5C12 16 24 9.5 24 9.5C24 9.5 36 16 36 22.5V37" stroke="#c79f52" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.5 34H31.5M18.5 29.5H29.5M21 25H27" stroke="#fbf9f4" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M24 16L25.8 18.8L24 21.6L22.2 18.8L24 16Z" fill="#c79f52"/>
+  <text x="62" y="25" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="2" fill="#171a16">MAKKAH</text>
+  <text x="63" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.6" fill="#1e4938">LAUNDRY SERVICE</text>
 </svg>

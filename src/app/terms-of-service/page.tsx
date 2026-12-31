@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { TopBar } from "@/components/layout/TopBar";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -38,17 +37,16 @@ export default function TermsOfServicePage() {
           ]),
         ]}
       />
-      <TopBar />
       <Navbar />
       <main>
         <PageBanner title="Terms of Service" breadcrumb="Terms of Service" />
 
-        <section className="bg-white py-12 sm:py-16 lg:py-20">
-          <div className="mx-auto max-w-3xl space-y-6 px-4 text-sm leading-relaxed text-ink-600 sm:px-6 sm:text-[15px] lg:px-8">
-            <p className="text-xs font-semibold uppercase tracking-wider text-brand-700">
+        <section className="bg-surface py-14 sm:py-20">
+          <div className="mx-auto max-w-3xl space-y-6 px-4 text-[15px] leading-[1.75] text-ink-600 sm:px-6 lg:px-8">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-700">
               Last Updated: December 2026
             </p>
-            <h2 className="text-2xl font-extrabold text-ink-900">
+            <h2 className="font-display text-[30px] font-semibold text-ink-900">
               1. Digital Weighing &amp; Pricing
             </h2>
             <p>
@@ -56,10 +54,10 @@ export default function TermsOfServicePage() {
               Before washing begins, our team sends a clear WhatsApp
               confirmation stating the exact weight and SAR total based on your
               selected plan (Standard Press SAR 15/kg, Standard Wash SAR 18/kg,
-              or Urgent 4-Hour Plan SAR 25/kg + SAR 5 pickup/delivery).
+              or Urgent 3-Hour Plan SAR 25/kg + SAR 5 pickup/delivery).
             </p>
 
-            <h2 className="text-2xl font-extrabold text-ink-900">
+            <h2 className="font-display text-[30px] font-semibold text-ink-900">
               2. Individual Loads &amp; Ihram Care
             </h2>
             <p>
@@ -70,23 +68,23 @@ export default function TermsOfServicePage() {
               laundry bags.
             </p>
 
-            <h2 className="text-2xl font-extrabold text-ink-900">
+            <h2 className="font-display text-[30px] font-semibold text-ink-900">
               3. Delivery &amp; Support
             </h2>
             <p>
-              Standard plans deliver within 12 hours and Urgent plans within 4
+              Standard plans deliver within 10 hours and Urgent plans within 3
               hours around central Makkah. For questions, order modifications,
               or special fabric requests, contact us anytime via{" "}
               <Link
                 href="/contact"
-                className="font-bold text-brand-700 underline underline-offset-2"
+                className="font-medium text-brand-800 underline underline-offset-4"
               >
                 our contact page
               </Link>{" "}
               or{" "}
               <a
                 href={SITE_INFO.phoneHref}
-                className="font-bold text-brand-700 underline underline-offset-2"
+                className="font-medium text-brand-800 underline underline-offset-4"
               >
                 {SITE_INFO.phoneDisplay}
               </a>

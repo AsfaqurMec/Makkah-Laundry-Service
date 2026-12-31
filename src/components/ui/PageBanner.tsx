@@ -17,7 +17,7 @@ export function PageBanner({
   return (
     <section
       aria-label={`${title} page header`}
-      className="relative overflow-hidden bg-brand-950 py-14 text-center text-white sm:py-18 lg:py-20"
+      className="relative overflow-hidden bg-brand-950 py-16 text-surface sm:py-22 lg:py-26"
     >
       <Image
         src={image}
@@ -26,57 +26,44 @@ export function PageBanner({
         priority
         fetchPriority="high"
         sizes="100vw"
-        className="object-cover opacity-35"
+        className="object-cover opacity-30"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-brand-950/85 via-brand-900/75 to-brand-950/90"
+        className="absolute inset-0 bg-gradient-to-r from-brand-950/92 via-brand-950/78 to-brand-950/65"
+      />
+      <div
+        aria-hidden="true"
+        className="bg-sanctuary-grid pointer-events-none absolute inset-0 opacity-60"
       />
 
-      {/* Subtle ambient light rings matching the inner-page mockups */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-16 -top-12 h-56 w-56 rounded-full border border-white/10"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-20 right-10 h-64 w-64 rounded-full border border-white/10"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-[22%] top-8 h-3 w-3 rounded-full bg-white/15"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute left-[18%] bottom-8 h-2.5 w-2.5 rounded-full bg-accent-400/35"
-      />
-
-      <div className="relative z-10 mx-auto max-w-4xl px-5">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav
           aria-label="Breadcrumb"
-          className="flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-white/75 sm:text-[13px]"
+          className="flex flex-wrap items-center gap-2.5 text-[11px] font-medium uppercase tracking-[0.2em] text-surface/70"
         >
-          <Link href="/" className="transition hover:text-accent-400">
+          <span aria-hidden="true" className="h-px w-7 bg-accent-400" />
+          <Link href="/" className="transition hover:text-accent-300">
             Home
           </Link>
           {parentBreadcrumb && (
             <>
-              <span aria-hidden="true">/</span>
+              <span aria-hidden="true" className="text-surface/35">/</span>
               <Link
                 href={parentBreadcrumb.href}
-                className="transition hover:text-accent-400"
+                className="transition hover:text-accent-300"
               >
                 {parentBreadcrumb.label}
               </Link>
             </>
           )}
-          <span aria-hidden="true">/</span>
-          <span className="text-white" aria-current="page">
+          <span aria-hidden="true" className="text-surface/35">/</span>
+          <span className="text-accent-300" aria-current="page">
             {breadcrumb}
           </span>
         </nav>
 
-        <h1 className="mt-2.5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-[44px]">
+        <h1 className="mt-4 max-w-3xl font-display text-[42px] font-semibold leading-[1.04] tracking-[-0.015em] text-surface sm:text-[54px] lg:text-[62px]">
           {title}
         </h1>
       </div>

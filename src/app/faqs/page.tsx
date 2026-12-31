@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { TopBar } from "@/components/layout/TopBar";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -19,7 +18,7 @@ import {
 export const metadata: Metadata = createPageMetadata({
   title: "FAQs | Ihram Cleaning, Pricing & Delivery in Makkah",
   description:
-    "Answers to frequently asked questions about fragrance-free Ihram cleaning, individual wash loads, digital per-kg weighing, and 4-hour hotel pickup times in Makkah.",
+    "Answers to frequently asked questions about fragrance-free Ihram cleaning, individual wash loads, digital per-kg weighing, and 3-hour hotel pickup times in Makkah.",
   path: "/faqs",
   keywords: [
     "Makkah laundry FAQs",
@@ -51,7 +50,6 @@ export default function FaqsPage() {
           getFaqSchema(FULL_FAQS),
         ]}
       />
-      <TopBar />
       <Navbar />
       <main>
         <PageBanner
